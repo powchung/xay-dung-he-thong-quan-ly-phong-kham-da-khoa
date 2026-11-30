@@ -35,9 +35,7 @@ QuanLyPhongKham/
 ├── src/
 │   └── vn/phongkham/        
 │       └── resources/    
-├── lib/                  
-├── bin/                
-├── ico/                   
+├── lib/                 
 ├── 03_createsql.sql       
 ├── 04_security.sql        
 ├── db.properties           
