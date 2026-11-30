@@ -3,6 +3,8 @@
 
 Ứng dụng desktop quản lý phòng khám, xây dựng bằng Java Swing và SQL Server.
 
+![Màn hình đăng nhập](src/vn/phongkham/resources/dangnhap1.jpg)
+
 ## Chức năng chính
 
 - Quản lý bệnh nhân và lịch hẹn.
